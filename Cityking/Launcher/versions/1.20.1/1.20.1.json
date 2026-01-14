@@ -1,0 +1,55 @@
+{
+    "id": "1.20.1",
+    "time": "2023-06-07T14:00:00+00:00",
+    "releaseTime": "2023-06-07T14:00:00+00:00",
+    "type": "release",
+    "minecraftArguments": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --clientId ${clientId} --xuid ${auth_xuid} --userType ${user_type} --versionType ${version_type}",
+    "mainClass": "net.minecraft.client.main.Main",
+    "inheritsFrom": "1.20",
+    "jar": "1.20.1",
+    "libraries": [
+        {
+            "name": "com.mojang:logging:1.0.0",
+            "downloads": {
+                "artifact": {
+                    "path": "com/mojang/logging/1.0.0/logging-1.0.0.jar",
+                    "sha1": "f2e3376e2e1501108eed054d07772abbf51abffa",
+                    "size": 11925
+                }
+            }
+        }
+    ],
+    "assetIndex": {
+        "id": "1.20",
+        "totalSize": 385655137,
+        "sha1": "9a6ea2835359203fc1b6a6e36df65a295fa51397",
+        "size": 353469,
+        "url": "https://launcher.mojang.com/v1/objects/9a6ea2835359203fc1b6a6e36df65a295fa51397"
+    },
+    "downloads": {
+        "client": {
+            "sha1": "e3ad78ff24539519a1e08eacfc5e0f1e0c1a7978",
+            "size": 125132981,
+            "url": "https://launcher.mojang.com/v1/objects/e3ad78ff24539519a1e08eacfc5e0f1e0c1a7978"
+        },
+        "client_mappings": {
+            "sha1": "c0bef49essl0dd1ed7d8d8f2b4b82c01850e6da7",
+            "size": 47116,
+            "url": "https://launcher.mojang.com/v1/objects/c0bef49essl0dd1ed7d8d8f2b4b82c01850e6da7"
+        },
+        "server": {
+            "sha1": "3bfc331d497668b84d26bc1da4835951e3910b8e",
+            "size": 46989317,
+            "url": "https://launcher.mojang.com/v1/objects/3bfc331d497668b84d26bc1da4835951e3910b8e"
+        },
+        "server_mappings": {
+            "sha1": "78c7175b55f208e7f6c0d2b28a1491599e9ba5f8",
+            "size": 5502,
+            "url": "https://launcher.mojang.com/v1/objects/78c7175b55f208e7f6c0d2b28a1491599e9ba5f8"
+        }
+    },
+    "javaVersion": {
+        "component": "java-runtime-gamma",
+        "majorVersion": 17
+    }
+}

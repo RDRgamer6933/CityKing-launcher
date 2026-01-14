@@ -1,0 +1,12 @@
+[
+    {
+        "username": "Player1",
+        "lastPlayed": null,
+        "favorite": false
+    },
+    {
+        "username": "Player2",
+        "lastPlayed": null,
+        "favorite": false
+    }
+]

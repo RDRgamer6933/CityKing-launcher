@@ -1,0 +1,9 @@
+{
+    "username": "Player",
+    "minRam": 512,
+    "maxRam": 2048,
+    "version": "",
+    "javaPath": "auto",
+    "checkUpdates": true,
+    "theme": "dark"
+}
